@@ -1,6 +1,23 @@
 # Kevin and Jean <3
 
-Slack bot that reminds your team before your daily lunch order deadline. Posts in the channel at 15, 10, and 5 minutes before the deadline—at 10 and 5 it @mentions only people who haven’t ordered yet. Supports multiple DoorDash group order links (scrapes each and merges “who has ordered”) and an “I’ve ordered” fallback.
+Slack bot that reminds your team before your daily lunch order deadline.  
+**Contributors:** Kevin & Jean.
+
+## Publish to GitHub and add Jean
+
+1. **Create the repo on GitHub**  
+   Go to [github.com/new](https://github.com/new). Name it `kevin-and-jean` (or whatever you like). Don’t add a README or .gitignore (you already have them). Create the repo.
+
+2. **Push this project** (from your machine):
+   ```bash
+   cd kevin-and-jean
+   git remote add origin https://github.com/YOUR_USERNAME/kevin-and-jean.git
+   git push -u origin main
+   ```
+   Replace `YOUR_USERNAME` with your GitHub username.
+
+3. **Add Jean as a collaborator**  
+   On GitHub: repo → **Settings** → **Collaborators** → **Add people**. Enter Jean’s GitHub username or email and send the invite. Posts in the channel at 15, 10, and 5 minutes before the deadline—at 10 and 5 it @mentions only people who haven’t ordered yet. Supports multiple DoorDash group order links (scrapes each and merges “who has ordered”) and an “I’ve ordered” fallback.
 
 ## What it does
 
